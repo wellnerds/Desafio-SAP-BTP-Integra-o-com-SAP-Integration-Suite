@@ -1,0 +1,12 @@
+{
+  "empresa": {
+    "nome": "WELLINGTON FERREIRA ME",
+    "fantasia": "ALMEIDA CONSULTORIA",
+    "situacao": "ATIVA",
+    "cnpj": "03644489000190"
+  },
+  "integracao": {
+    "status": "sucesso",
+    "origem": "ReceitaWS"
+  }
+}
