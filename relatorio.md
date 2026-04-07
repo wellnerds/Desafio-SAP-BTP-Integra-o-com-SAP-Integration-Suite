@@ -62,15 +62,6 @@ Executa a chamada HTTP GET para a API externa
 ### 5. Response  
 Retorna o resultado da integração para o cliente  
 
----
-
-## 📥 Payload de Entrada
-
-```json
-{
-  "cnpj": "03644489000190"
-}
-
 🌐 Endpoint Externo
 https://www.receitaws.com.br/v1/cnpj/${property.cnpj}
 
@@ -129,3 +120,13 @@ Este projeto reforça não apenas a parte técnica, mas também a capacidade de 
 👨‍💻 Autor
 Wellington Ferreira da Silva
 Analista de Integração | SAP BTP | Cloud Integration
+
+---
+
+## 📥 Payload de Entrada
+
+```json
+{
+  "cnpj": "03644489000190"
+}
+
